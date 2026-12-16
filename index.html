@@ -3,34 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>R7 E-SPORTS — Download App v4.8.1</title>
-<meta name="description" content="Download R7 E-SPORTS Android app v4.8.1 — Free Fire scrims, drills, team ranking, coaches.">
+<title>R7 E-SPORTS — Download App v4.8.1 (Android + iPhone)</title>
+<meta name="description" content="R7 E-SPORTS v4.8.1 — Android APK download, iPhone ke liye web app. Free Fire scrims, drills, team ranking, coaches.">
+<meta name="theme-color" content="#0b0f17">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0f17;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
-.card{max-width:480px;width:100%;text-align:center;background:#121a29;border:1px solid #22314d;border-radius:24px;padding:36px 28px}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0f17;color:#fff;min-height:100vh;display:flex;align-items:flex-start;justify-content:center;padding:24px 16px 40px}
+.wrap{max-width:480px;width:100%}
+.head{text-align:center;margin-bottom:20px}
 .logo{width:96px;height:96px;border-radius:24px;object-fit:cover}
-h1{margin:18px 0 6px;font-size:30px;letter-spacing:.5px}
+h1{margin:16px 0 6px;font-size:30px;letter-spacing:.5px}
 .ver{color:#8fb3ff;font-weight:600}
-p{color:#b9c6dd;line-height:1.55}
-.btn{display:block;margin:26px 0 14px;background:#2979ff;color:#fff;text-decoration:none;font-size:20px;font-weight:800;padding:18px 20px;border-radius:16px}
+.tag{color:#b9c6dd;line-height:1.55;margin:10px 0 0}
+.card{background:#121a29;border:1px solid #22314d;border-radius:24px;padding:26px 24px;margin-bottom:16px;position:relative}
+.card.hot{border-color:#2979ff;box-shadow:0 0 0 1px #2979ff,0 12px 32px rgba(41,121,255,.18)}
+.badge{display:none;position:absolute;top:-12px;left:20px;background:#2979ff;color:#fff;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px;letter-spacing:.3px}
+.card.hot .badge{display:block}
+.card h2{margin:0 0 4px;font-size:21px}
+.card .sub{color:#8fb3ff;font-weight:600;font-size:14px;margin-bottom:8px}
+.card p{color:#b9c6dd;line-height:1.55;margin:8px 0 0}
+.btn{display:block;margin:20px 0 6px;background:#2979ff;color:#fff;text-decoration:none;text-align:center;font-size:19px;font-weight:800;padding:17px 18px;border-radius:16px}
 .btn:active{transform:scale(.98)}
-.small{font-size:13px;color:#7d8cab}
-.steps{text-align:left;color:#b9c6dd;line-height:1.7;margin:18px 4px 0;padding-left:20px}
+.steps{text-align:left;color:#b9c6dd;line-height:1.7;margin:16px 2px 0;padding-left:20px}
+.steps b{color:#fff}
+.note{margin-top:14px;background:#0d1524;border:1px solid #22314d;border-radius:14px;padding:12px 14px;color:#9fb2cf;font-size:14px;line-height:1.55}
+.foot{text-align:center;color:#7d8cab;font-size:13px;margin-top:6px}
 </style>
 </head>
 <body>
-<div class="card">
-<img class="logo" src="logo.png" alt="R7 E-SPORTS logo">
-<h1>R7 E-SPORTS</h1>
-<div class="ver">Version 4.8.1 &middot; Android</div>
-<p>Free Fire scrims, daily drills, team ranking, coaches aur Game Analyst — sab ek app me.</p>
-<a class="btn" href="https://github.com/arjun408408/r7-download/releases/download/v4.8.1/R7-v4.8.1-final.apk" download>⬇ Download APK (94 MB)</a>
-<div class="small">Official R7 E-SPORTS app &middot; Made by Nalox</div>
-<ol class="steps">
-<li>Download button dabao, APK download hoga.</li>
-<li>Downloaded file kholo aur <b>Install</b> dabao.</li>
-<li>Agar phone puche to "Install unknown apps" allow karo.</li>
-</ol>
+<div class="wrap">
+  <div class="head">
+    <img class="logo" src="logo.png" alt="R7 E-SPORTS logo">
+    <h1>R7 E-SPORTS</h1>
+    <div class="ver">Version 4.8.1 &middot; Android + iPhone</div>
+    <p class="tag">Free Fire scrims, daily drills, team ranking, coaches aur Game Analyst — sab ek app me.</p>
+  </div>
+
+  <div id="cards">
+    <section class="card" id="ios-card">
+      <span class="badge">🍎 Tumhare iPhone ke liye</span>
+      <h2>iPhone / iPad</h2>
+      <div class="sub">Web App &middot; install ki zaroorat nahi</div>
+      <p>iPhone par R7 seedha browser se chalta hai — wahi account, wahi team, wahi data.</p>
+      <a class="btn" href="https://r7esports.xyz/play/">▶ Open Web App</a>
+      <ol class="steps">
+        <li>Upar wala <b>Open Web App</b> button dabao (Safari me khulega).</li>
+        <li>Neeche <b>Share</b> button (⬆️ wala) dabao.</li>
+        <li><b>Add to Home Screen</b> chuno, phir <b>Add</b> dabao.</li>
+        <li>Home screen par bane <b>R7 icon</b> se app kholo aur <b>Google sign-in</b> karo — bas, ho gaya!</li>
+      </ol>
+      <div class="note">ℹ️ Ek hi farq hai: drill <b>alarm</b> sirf Android app me hai. Baaki sab — team, scrims, drills, chat, ranking — iPhone par bhi same chalega.</div>
+    </section>
+
+    <section class="card" id="android-card">
+      <span class="badge">🤖 Tumhare Android ke liye</span>
+      <h2>Android</h2>
+      <div class="sub">APK Download &middot; v4.8.1</div>
+      <p>Poora app phone me install karo — drill alarm ke saath.</p>
+      <a class="btn" href="https://github.com/arjun408408/r7-download/releases/download/v4.8.1/R7-v4.8.1-final.apk" download>⬇ Download APK (94 MB)</a>
+      <ol class="steps">
+        <li>Download button dabao, APK download hoga.</li>
+        <li>Downloaded file kholo aur <b>Install</b> dabao.</li>
+        <li>Agar phone puche to "Install unknown apps" allow karo.</li>
+      </ol>
+    </section>
+  </div>
+
+  <div class="foot">Official R7 E-SPORTS app &middot; Made by Nalox</div>
 </div>
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var ios = document.getElementById('ios-card');
+  var android = document.getElementById('android-card');
+  var cards = document.getElementById('cards');
+  if (isIOS) {
+    ios.classList.add('hot');
+    cards.insertBefore(ios, android);
+  } else if (isAndroid) {
+    android.classList.add('hot');
+    cards.insertBefore(android, ios);
+  }
+})();
+</script>
 </body>
 </html>
